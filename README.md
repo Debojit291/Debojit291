@@ -45,20 +45,16 @@
 ---
 
 ## 🏆 GitHub Trophies
-
 <p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Debojit291&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&row=1" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Debojit291&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
----
 
 ## 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Debojit291&theme=tokyo-night&hide_border=true&area=true" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Debojit291&theme=tokyo-night&hide_border=true&area=true" />
 </p>
-
----
 
 ## 💻 Featured Projects
 
