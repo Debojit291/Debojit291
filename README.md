@@ -59,13 +59,17 @@
 ## 💻 Featured Projects
 
 | Project | Description |
-|---|---|
-| 🧮 Python Calculator | A simple calculator with multiple mathematical operations. |
-| 🏥 Sahara – ElderCare AI | A voice-first healthcare companion concept for senior citizens. |
-| 🏠 Rent Calculator | A Python project for calculating rent expenses. |
-| 🎮 Quiz Game | An interactive Python quiz game. |
-| ✊ Rock Paper Scissors | A classic Python game. |
+## 💻 Featured Projects
 
+| Project | Description |
+|:---|:---|
+| 🏥 [Sahara – ElderCare AI](https://github.com/Debojit291/sahara-eldercare-ai) | A voice-first healthcare companion for senior citizens. |
+| 🧮 [Python Calculator](YOUR_CALCULATOR_LINK) | A beginner-friendly calculator built using Python. |
+| 🏠 [Rent Calculator](https://github.com/Debojit291/rent-calculator-python) | Calculates shared room expenses using Python. |
+| 🎮 [Quiz Game](YOUR_QUIZ_GAME_LINK) | An interactive quiz game built using Python. |
+| ✊ [Rock Paper Scissors](https://github.com/Debojit291/rock-paper-scissors-python) | A classic Python game. |
+| 🎯 [Number Guessing Game](https://github.com/Debojit291/Python-random-number-guessing-game) | Guess a randomly generated number. |
+| ⏱️ [Countdown Timer](https://github.com/Debojit291/python-countdown-timer) | A countdown timer using Python's time module. |
 ---
 
 ## 🌐 Connect With Me
