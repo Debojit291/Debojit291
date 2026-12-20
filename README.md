@@ -55,6 +55,15 @@
 <p align="center">
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Debojit291&theme=tokyo-night&hide_border=true&area=true" />
 </p>
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/Debojit291/Debojit291/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+
+</div>
 
 ## 💻 Featured Projects
 
