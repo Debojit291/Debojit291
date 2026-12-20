@@ -20,9 +20,9 @@ jobs:
         uses: Platane/snk@v3
         with:
           github_user_name: Debojit291
-          outputs: |
-            dist/github-contribution-grid-snake.svg?color_snake=%23005bff&color_dots=%23eaf2ff,%23c6dcff,%2391bdff,%234d91ff,%23005bff
-            dist/github-contribution-grid-snake-dark.svg?color_snake=%23005bff&color_dots=%23eaf2ff,%23c6dcff,%2391bdff,%234d91ff,%23005bff
+                    outputs: |
+            dist/github-contribution-grid-snake.svg?color_snake=#005bff&color_dots=#eaf2ff,#c6dcff,#91bdff,#4d91ff,#005bff
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#005bff&color_dots=#eaf2ff,#c6dcff,#91bdff,#4d91ff,#005bff
 
       - name: Push Snake to Output Branch
         uses: peaceiris/actions-gh-pages@v4
