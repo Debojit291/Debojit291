@@ -1,50 +1,50 @@
 <h1 align="center">Hi There! 👋 I'm Debojit Singha</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=630&lines=Python+Developer+%F0%9F%90%8D;AI+%26+Machine+Learning+Enthusiast+%F0%9F%A4%96;Data+Science+Explorer+%F0%9F%93%8A;Building+Innovative+Projects+%E2%9A%A1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=630&lines=First-Year+CSE+Student+%F0%9F%8E%93;Python+Beginner+%26+Learner+%F0%9F%90%8D;Exploring+AI%2C+ML+%26+Data+Science+%F0%9F%93%8A;Building+Fun+Projects+Every+Day+%E2%9A%A1" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:005bff,100:00f7ff&height=120&section=header&text=Welcome%20To%20My%20Profile&fontColor=ffffff&fontSize=22&animation=fadeIn&fontAlignY=35" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:005bff,100:00f7ff&height=120&section=header&text=Welcome%20To%20My%20Coding%20Journey&fontColor=ffffff&fontSize=22&animation=fadeIn&fontAlignY=35" />
 </p>
 
 ---
 
 ## 🧭 About Me
 
-- 🎓 **First-year Computer Science Engineering student** passionate about software engineering.
-- 🐍 Dedicated **Python Developer** building robust, clean, and efficient applications.
-- 🤖 Exploring the frontiers of **Artificial Intelligence, Machine Learning, and Data Science**.
-- 💡 Focused on solving real-world problems through innovative code and automation.
-- 🌱 Constantly learning, experimenting, and growing every single day.
+- 🎓 **First-year Computer Science Engineering student** starting my journey in tech.
+- 🐍 Enthusiastic **Python beginner**, learning how to build useful scripts and applications.
+- 📊 Curiously exploring the worlds of **Data Science, AI, and Machine Learning**.
+- 🛠️ Enjoying building small projects to test concepts and sharpen my problem-solving skills.
+- 🤝 Always excited to learn new things, collaborate, and grow with the developer community!
 
 ---
 
-## 🛠️ Tech Stack & Skills
+## 🛠️ Tech Stack & Tools I'm Learning
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,mysql,numpy,pandas,matplotlib,linux,discord&theme=dark" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,mysql,numpy,pandas&theme=dark" alt="Tech Stack Icons" />
 </p>
 
 <p align="center">
-  <code>Python</code> • <code>Git/GitHub</code> • <code>NumPy</code> • <code>Pandas</code> • <code>Matplotlib</code> • <code>MySQL</code> • <code>VS Code</code> • <code>Machine Learning Basics</code>
+  <code>Python</code> • <code>Git</code> • <code>GitHub</code> • <code>VS Code</code> • <code>MySQL</code> • <code>NumPy (Learning)</code> • <code>Pandas (Learning)</code>
 </p>
 
 ---
 
-## 💻 Featured Projects
+## 💻 My Projects & Experiments
 
-| Project | Description | Tech / Link |
+| Project | Description | Link |
 |:---|:---|:---|
-| ⚡ **[py-volt](https://github.com/Debojit291/py-volt)** | A lightweight utility package / library built for Python developers. | [GitHub Repository](https://github.com/Debojit291/py-volt) |
-| 🏥 **[Sahara – ElderCare AI](https://github.com/Debojit291/sahara-eldercare-ai)** | A voice-first healthcare companion designed for senior citizens. | [GitHub Repository](https://github.com/Debojit291/sahara-eldercare-ai) |
-| 🏠 **[Rent Calculator](https://github.com/Debojit291/rent-calculator-python)** | Smart calculator for splitting shared room expenses effortlessly. | [GitHub Repository](https://github.com/Debojit291/rent-calculator-python) |
-| ✊ **[Rock Paper Scissors](https://github.com/Debojit291/rock-paper-scissors-python)** | Interactive and classic Python CLI/game implementation. | [GitHub Repository](https://github.com/Debojit291/rock-paper-scissors-python) |
-| 🎯 **[Number Guessing Game](https://github.com/Debojit291/Python-random-number-guessing-game)** | Fun random number guessing challenge built in Python. | [GitHub Repository](https://github.com/Debojit291/Python-random-number-guessing-game) |
+| ⚡ **py-volt** | A lightweight utility package I'm experimenting with in Python. | [GitHub Repository](https://github.com/Debojit291/py-volt) |
+| 🏥 **Sahara – ElderCare AI** | Exploring voice-first healthcare companion ideas for senior citizens. | [GitHub Repository](https://github.com/Debojit291/sahara-eldercare-ai) |
+| 🏠 **Rent Calculator** | A practical Python script to calculate and split shared room expenses. | [GitHub Repository](https://github.com/Debojit291/rent-calculator-python) |
+| ✊ **Rock Paper Scissors** | A fun, classic Python game implementation for beginners. | [GitHub Repository](https://github.com/Debojit291/rock-paper-scissors-python) |
+| 🎯 **Number Guessing Game** | Interactive random number guessing challenge built while practicing Python. | [GitHub Repository](https://github.com/Debojit291/Python-random-number-guessing-game) |
 
 ---
 
-## 📊 GitHub Statistics & Metrics
+## 📊 GitHub Activity & Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Debojit291&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=1a1b26&title_color=00f7ff&icon_color=00f7ff&text_color=c0caf5" />
@@ -86,4 +86,4 @@
   <img src="https://komarev.com/ghpvc/?username=Debojit291&label=Profile%20Views&color=00F7FF&style=flat" />
 </p>
 
-<h3 align="center">⚡ Keep Learning. Keep Building. Keep Growing. 🚀</h3>
+<h3 align="center">⚡ Always learning, exploring, and building! 🚀</h3>
