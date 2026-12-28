@@ -13,8 +13,9 @@
 ## 🧭 About Me
 
 - 🎓 **Computer Science Engineering student** starting my journey in tech.
-- 🐍 Enthusiastic **Python developer**, learning how to build useful scripts and applications.
-- 📊 Curiously exploring the worlds of **Data Science, AI, and Machine Learning**.
+- 🐍 Enthusiastic **Python learner**, building useful scripts and automated applications.
+- 📊 Deeply exploring **Data Science with NumPy and Pandas**.
+- 🤖 Learning the fundamentals of **Artificial Intelligence and Machine Learning**.
 - 🛠️ Enjoying building small projects to test concepts and sharpen my problem-solving skills.
 - 🤝 Always excited to learn new things, collaborate, and grow with the developer community!
 
@@ -23,11 +24,11 @@
 ## 🛠️ Tech Stack & Tools I'm Learning
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,mysql,numpy,pandas&theme=dark" alt="Tech Stack Icons" />
+  <img src="https://skillicons.dev/icons?i=python,git,github,vscode,numpy,pandas&theme=dark" alt="Tech Stack Icons" />
 </p>
 
 <p align="center">
-  <code>Python</code> • <code>Git</code> • <code>GitHub</code> • <code>VS Code</code> • <code>MySQL</code> • <code>NumPy (Learning)</code> • <code>Pandas (Learning)</code>
+  <code>Python</code> • <code>NumPy</code> • <code>Pandas</code> • <code>Git</code> • <code>GitHub</code> • <code>VS Code</code>
 </p>
 
 ---
@@ -79,16 +80,6 @@
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
-
----
-
-### 💡 Tips to make your LinkedIn Profile stand out as a beginner:
-
-1. **Custom URL**: Your link `linkedin.com/in/debojit-singha-03536742b` works well, but if you want it cleaner, you can go to your LinkedIn settings and shorten it to just `linkedin.com/in/debojit-singha` if available!
-2. **Headline**: Set your LinkedIn headline to something clear like:  
-   *`Computer Science Student | Python & AI/ML Learner | Building Open Source Projects`*
-3. **About Section**: Keep a short summary of what you enjoy building (Python, Data Science, AI/ML) and that you're a first-year CSE student exploring software development.
-4. **Featured Section**: Pin your best GitHub repositories like **py-volt** and **Sahara – ElderCare AI** right to the top of your LinkedIn profile so recruiters and peers can see your code immediately!
 
 ---
 
