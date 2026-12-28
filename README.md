@@ -72,13 +72,23 @@
 ## 🌐 Connect With Me
 
 <p align="center">
-  <a href="https://github.com/Debojit291">
+  <a href="https://github.com/Debojit291" target="_blank">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/debojit-singha-03536742b/">
+  <a href="https://www.linkedin.com/in/debojit-singha-03536742b/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
 </p>
+
+---
+
+### 💡 Tips to make your LinkedIn Profile stand out as a beginner:
+
+1. **Custom URL**: Your link `linkedin.com/in/debojit-singha-03536742b` works well, but if you want it cleaner, you can go to your LinkedIn settings and shorten it to just `linkedin.com/in/debojit-singha` if available!
+2. **Headline**: Set your LinkedIn headline to something clear like:  
+   *`Computer Science Student | Python & AI/ML Learner | Building Open Source Projects`*
+3. **About Section**: Keep a short summary of what you enjoy building (Python, Data Science, AI/ML) and that you're a first-year CSE student exploring software development.
+4. **Featured Section**: Pin your best GitHub repositories like **py-volt** and **Sahara – ElderCare AI** right to the top of your LinkedIn profile so recruiters and peers can see your code immediately!
 
 ---
 
