@@ -1,21 +1,21 @@
-<div align="center">
-
 # 👋 Hi, I'm Debojit Singha
 
 ### 💻 Python Developer | Aspiring AI/ML & Data Science Engineer
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Python+Developer+%F0%9F%90%8D;Exploring+Data+Science+%F0%9F%93%8A;Learning+AI+%26+Machine+Learning+%F0%9F%A4%96;Building+Projects+and+Learning+Every+Day+%F0%9F%9A%80" alt="Typing SVG" />
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=600&lines=Python+Developer+%F0%9F%90%8D;Exploring+Data+Science+%F0%9F%93%8A;Learning+AI+%26+Machine+Learning+%F0%9F%A4%96;Building+Projects+and+Learning+Every+Day+%F0%9F%9A%80" alt="Typing SVG" />
+</p>
 
 ---
 
 ## 🚀 About Me
 
-- 🎓 First-year Computer Science Engineering student.
-- 🐍 Learning and building projects with Python.
-- 📊 Exploring Data Science, AI and Machine Learning.
-- 🌱 Improving my problem-solving and programming skills.
-- 💡 Interested in building useful real-world projects.
-- 🤝 Open to learning, collaboration and opportunities.
+- 🎓 **First-year Computer Science Engineering student**
+- 🐍 Learning and building projects with **Python**
+- 📊 Exploring **Data Science, AI and Machine Learning**
+- 🌱 Improving my **problem-solving and programming skills**
+- 💡 Interested in building **useful real-world projects**
+- 🤝 Open to **learning, collaboration and opportunities**
 
 ---
 
@@ -25,7 +25,9 @@
   <img src="https://skillicons.dev/icons?i=python,git,github,vscode,mysql,numpy,pandas,matplotlib&theme=dark" />
 </p>
 
-**Focus:** Data Analysis • Machine Learning
+<p align="center">
+  <b>Focus:</b> Data Analysis • Machine Learning
+</p>
 
 ---
 
@@ -90,5 +92,3 @@
 <h3 align="center">⚡ Keep Learning. Keep Building. Keep Growing. 🚀</h3>
 
 <p align="center">⭐ Thanks for visiting my profile!</p>
-
-</div>
