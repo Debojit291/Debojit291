@@ -1,11 +1,11 @@
 <h1 align="center">Hi There! 👋 I'm Debojit Singha</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00F7FF&center=true&vCenter=true&width=630&lines=First-Year+CSE+Student+%F0%9F%8E%93;Python+Beginner+%26+Learner+%F0%9F%90%8D;Exploring+AI%2C+ML+%26+Data+Science+%F0%9F%93%8A;Building+Fun+Projects+Every+Day+%E2%9A%A1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=630&lines=First-Year+CSE+Student+%F0%9F%8E%93;Python+Beginner+%26+Learner+%F0%9F%90%8D;Exploring+AI%2C+ML+%26+Data+Science+%F0%9F%93%8A;Building+Fun+Projects+Every+Day+%E2%9A%A1" alt="Typing SVG" />
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:005bff,100:00f7ff&height=120&section=header&text=Welcome%20To%20My%20Coding%20Journey&fontColor=ffffff&fontSize=22&animation=fadeIn&fontAlignY=35" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,30&height=120&section=header&text=Welcome%20To%20My%20Coding%20Journey&fontColor=818cf8&fontSize=22&animation=fadeIn&fontAlignY=35" />
 </p>
 
 ---
@@ -47,16 +47,16 @@
 ## 📊 GitHub Activity & Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Debojit291&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=1a1b26&title_color=00f7ff&icon_color=00f7ff&text_color=c0caf5" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Debojit291&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=00f7ff&text_color=c0caf5" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Debojit291&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&bg_color=1a1b26&title_color=818cf8&icon_color=6366F1&text_color=a9b1d6" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Debojit291&layout=compact&theme=tokyonight&hide_border=true&bg_color=1a1b26&title_color=818cf8&text_color=a9b1d6" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Debojit291&theme=tokyonight&hide_border=true&background=1a1b26&ring=00f7ff&fire=00f7ff&currStreakNum=c0caf5" />
+  <img src="https://streak-stats.demolab.com?user=Debojit291&theme=tokyonight&hide_border=true&background=1a1b26&ring=6366F1&fire=818cf8&currStreakNum=c0caf5" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Debojit291&theme=tokyo-night&hide_border=true&area=true&color=00f7ff&line=005bff" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Debojit291&theme=tokyo-night&hide_border=true&area=true&color=6366F1&line=818cf8" />
 </p>
 
 ---
@@ -83,7 +83,7 @@
 ---
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Debojit291&label=Profile%20Views&color=00F7FF&style=flat" />
+  <img src="https://komarev.com/ghpvc/?username=Debojit291&label=Profile%20Views&color=6366F1&style=flat" />
 </p>
 
 <h3 align="center">⚡ Always learning, exploring, and building! 🚀</h3>
