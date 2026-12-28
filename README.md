@@ -1,7 +1,7 @@
 <h1 align="center">Hi There! 👋 I'm Debojit Singha</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=630&lines=First-Year+CSE+Student+%F0%9F%8E%93;Python+Beginner+%26+Learner+%F0%9F%90%8D;Exploring+AI%2C+ML+%26+Data+Science+%F0%9F%93%8A;Building+Fun+Projects+Every+Day+%E2%9A%A1" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=6366F1&center=true&vCenter=true&width=630&lines=Computer+Science+Student+%F0%9F%8E%93;Python+Developer+%26+Learner+%F0%9F%90%8D;Exploring+AI%2C+ML+%26+Data+Science+%F0%9F%93%8A;Building+Fun+Projects+Every+Day+%E2%9A%A1" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -12,8 +12,8 @@
 
 ## 🧭 About Me
 
-- 🎓 **First-year Computer Science Engineering student** starting my journey in tech.
-- 🐍 Enthusiastic **Python beginner**, learning how to build useful scripts and applications.
+- 🎓 **Computer Science Engineering student** starting my journey in tech.
+- 🐍 Enthusiastic **Python developer**, learning how to build useful scripts and applications.
 - 📊 Curiously exploring the worlds of **Data Science, AI, and Machine Learning**.
 - 🛠️ Enjoying building small projects to test concepts and sharpen my problem-solving skills.
 - 🤝 Always excited to learn new things, collaborate, and grow with the developer community!
