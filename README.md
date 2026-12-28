@@ -37,8 +37,7 @@
 
 | Project | Description | Link |
 |:---|:---|:---|
-|  <img width="1024" height="1024" alt="image" src="https://github.com/user-attachments/assets/0fbc4427-1a05-4052-a1ff-537a84086f0c" />
-**PyVault--Atm-System** | A simple atm system working model. | [GitHub Repository](https://github.com/Debojit291/PyVault--Atm-System) |
+| 🏧**PyVault--Atm-System** | A simple atm system working model. | [GitHub Repository](https://github.com/Debojit291/PyVault--Atm-System) |
 | 🏥 **Sahara – ElderCare AI** | Exploring voice-first healthcare companion ideas for senior citizens. | [GitHub Repository](https://github.com/Debojit291/sahara-eldercare-ai) |
 | 🏠 **Rent Calculator** | A practical Python script to calculate and split shared room expenses. | [GitHub Repository](https://github.com/Debojit291/rent-calculator-python) |
 | ✊ **Rock Paper Scissors** | A fun, classic Python game implementation for beginners. | [GitHub Repository](https://github.com/Debojit291/rock-paper-scissors-python) |
